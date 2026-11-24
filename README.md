@@ -1,0 +1,16 @@
+# Layanan Antrean Kampus
+
+Aplikasi antrean layanan kampus (proyek TI3510 Dasar-Dasar DevOps dan Otomasi).
+
+## Anggota Tim
+| Nama | NIM | GitHub | Peran |
+|------|-----|--------|-------|
+| Ahmad Muzaki Ilham | 240131005 | MonseanoX | Ketua |
+
+## Cara Menjalankan
+Belum tersedia.
+
+## Aturan Kerja Tim
+- Setiap anggota memakai akun Linux dan identitas Git sendiri
+- Jalankan `git pull --rebase` sebelum push
+- Jangan commit file rahasia (.env, key, password)
