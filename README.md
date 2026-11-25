@@ -6,7 +6,7 @@ Aplikasi antrean layanan kampus (proyek TI3510 Dasar-Dasar DevOps dan Otomasi).
 | Nama | NIM | GitHub | Peran |
 |------|-----|--------|-------|
 | Ahmad Muzaki Ilham | 240131005 | MonseanoX | Ketua |
-|zaitunnam |2431128 |Monseanox |anggota
+|zaitunnam |240131128 |zaitunnam549-cyber |anggota
 ## Cara Menjalankan
 Belum tersedia.
 
