@@ -1,0 +1,4 @@
+# Profil Muzaki
+Nama: Ahmad Muzaki Ilham
+Peran: ketua
+Hal yang ingin dipelajari: Git branching dan kolaborasi DevOps.
